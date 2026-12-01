@@ -19,6 +19,6 @@
 # import testcases.testcase_bc_tuning
 
 # Import a testcase based on the options above. 
-# If not stated otherwise, testcases.testcase_blood_flow_model is executed by default
+# If not stated otherwise, testcases.testcase_blood_flow_model is executed by default.
 if __name__ == "__main__":
     import testcases.testcase_blood_flow_model
